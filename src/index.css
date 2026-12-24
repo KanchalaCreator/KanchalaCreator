@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-shadow {
+  text-shadow: 0 2px 6px rgba(18, 28, 42, 0.55);
+}
+
+.alpine-card {
+  background: rgba(25, 36, 52, 0.92);
+  border: 2px solid rgba(244, 214, 152, 0.42);
+  box-shadow: 0 18px 42px rgba(11, 20, 32, 0.42), inset 0 1px 0 rgba(255, 245, 224, 0.14);
+}
+
+.alpine-pill {
+  background: rgba(24, 35, 50, 0.88);
+  border: 1.5px solid rgba(244, 214, 152, 0.38);
+  box-shadow: 0 8px 20px rgba(12, 22, 36, 0.32), inset 0 1px 0 rgba(255, 245, 224, 0.14);
+}
+
+.alpine-button {
+  background: #e35336;
+  color: #fffaf0;
+  border: 2px solid #f7c98f;
+  box-shadow: 0 5px 0 #8d2c1b, 0 12px 24px rgba(15, 24, 38, 0.35);
+  transition: transform 90ms ease, box-shadow 90ms ease, background-color 120ms ease;
+}
+
+.alpine-button:hover {
+  background: #ef6144;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 0 #8d2c1b, 0 14px 28px rgba(15, 24, 38, 0.38);
+}
+
+.alpine-button:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #8d2c1b, 0 6px 12px rgba(15, 24, 38, 0.3);
+}
+
+.alpine-button-amber {
+  background: #d9952b;
+  color: #1c1b18;
+  border: 2px solid #fae0a2;
+  box-shadow: 0 4px 0 #8a5611, 0 10px 20px rgba(15, 24, 38, 0.28);
+  transition: transform 90ms ease, box-shadow 90ms ease, background-color 120ms ease;
+}
+
+.alpine-button-amber:hover {
+  background: #e8a73e;
+  transform: translateY(-1px);
+}
+
+.alpine-button-amber:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #8a5611;
+}
+
+.alpine-button-secondary {
+  background: rgba(45, 62, 84, 0.94);
+  color: #f4efe4;
+  border: 1.5px solid rgba(235, 218, 186, 0.38);
+  box-shadow: 0 4px 0 rgba(16, 26, 38, 0.72);
+  transition: transform 90ms ease, background-color 120ms ease;
+}
+
+.alpine-button-secondary:hover {
+  background: rgba(60, 82, 110, 0.96);
+  transform: translateY(-1px);
+}
+
+.alpine-button-secondary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 rgba(16, 26, 38, 0.72);
+}
+
+.alpine-button:disabled,
+.alpine-button-amber:disabled,
+.alpine-button-secondary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .alpine-button,
+  .alpine-button-amber,
+  .alpine-button-secondary {
+    transition: none;
+  }
+}
